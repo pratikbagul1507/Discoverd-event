@@ -1,0 +1,92 @@
+.container{
+       background-color: #e1dfdf;
+       border-radius: 20px;
+            max-width: 350px  !important;
+            padding: 10px;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-content: center;
+    align-items: center;
+}
+.discover{  
+    margin: 0px;
+    font-size: 25px;
+
+}
+.icon{
+    width: 40px;
+}
+header p {
+    opacity: 0.5;
+    margin-bottom: 10px;
+}
+.searchbox {
+background-color: white;
+    width: 300px;
+    display: flex;
+    align-items: center;
+        box-shadow: 0 6px 10px 0 #727272;
+    height: 40px;
+    padding: 10px;
+    margin: auto;
+    border-radius: 20px;
+}
+
+.searchbox input{
+        border: none;
+        outline: none;
+}
+
+.searchbox img{
+    width: 20px;
+}
+.button{
+    width: 300px;
+    margin: auto;
+    display: flex;
+    justify-content: space-around;
+    margin: 15px ;
+}
+.button button{
+    padding: 5px 10px;
+    border-radius: 17px;
+    background-color: #111827;
+    color: white;
+    border: none;
+}
+
+.all{
+    color: black !important;
+    background-color: white !important;
+    box-shadow: 0 6px 10px 0 #727272;
+}
+.cards{
+    padding: 10px;
+    background-color: white;
+    border-radius: 20px;
+    margin-top: 10px;
+     box-shadow: 0 6px 10px 0 #727272;
+}
+.cards img{
+    border-radius: 20px;
+    width: 200px;
+}
+.cards h1{
+    font-size: 15px;
+    margin: 0px;
+}
+
+.cards p{
+    opacity: 0.5;
+    font-size: 10px;
+}
+
+.cards button{
+     padding: 5px 55px;
+    border-radius: 17px;
+    background-color: #111827;
+    color: white;
+    border: none;
+}
